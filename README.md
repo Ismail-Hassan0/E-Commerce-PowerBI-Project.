@@ -31,8 +31,14 @@ This Power BI project provides an Executive Business Intelligence Report for an 
 ## 🛠️ Technical Details
 * **Tools Used**: Power BI, DAX, Data Modeling.
 * **File Format**: `.pbip` (Power BI Project format).
+## 🚀 How to Access & Use the Files
 
-## 🚀 How to Use This Repository
-1. Download the repository files.
-2. Open the `.pbip` file using Microsoft Power BI Desktop.
-3. Explore the various executive tabs (CEO, CFO, COO, CMO, CSO, Product) to interact with the dashboards.
+The full Power BI project files (.pbip) are hosted securely on Google Drive due to file size and structure. 
+
+🔗 **[Click Here to Download the Power BI Project Files]((https://drive.google.com/drive/folders/1GMgq7g4EexRByJn5T8DWvv3V9L8wJOZt?usp=sharing))**
+
+**Instructions:**
+1. Click the link above to download the project folder from Google Drive.
+2. Unzip the folder if necessary.
+3. Open the `.pbip` file using **Microsoft Power BI Desktop**.
+4. Explore the various executive tabs (CEO, CFO, COO, CMO, CSO, Product) to interact with the dashboards.
